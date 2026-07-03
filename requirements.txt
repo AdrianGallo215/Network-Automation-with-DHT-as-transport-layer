@@ -1,0 +1,6 @@
+netmiko>=4.0,<5.0
+# Si ves errores de "key exchange algorithm not found" contra el CR1000v
+# (IOS viejo con algoritmos SSH legacy, ver punto 3 del mapa de errores en
+# netmiko_runner.py), descomenta la siguiente línea para forzar una versión
+# de paramiko más permisiva con algoritmos antiguos:
+# paramiko==2.12.0
